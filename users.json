@@ -1,0 +1,40 @@
+{
+   "data": [
+      {
+         "id": "1",
+         "username": "trainee",
+         "password": "traineepass",
+         "role": "Trainee"
+      },
+      {
+         "id": "2",
+         "username": "trainer",
+         "password": "trainerpass",
+         "role": "Trainer"
+      },
+      {
+         "id": "3",
+         "username": "admin",
+         "password": "adminpass",
+         "role": "Admin"
+      },
+      {
+         "username": "trainee1",
+         "password": "trainee1pass",
+         "role": "Trainee",
+         "id": 263856617043307670
+      },
+      {
+         "username": "trainee2",
+         "password": "trainee2pass",
+         "role": "Trainee",
+         "id": 976868189919165345
+      },
+      {
+         "username": "trainer1",
+         "password": "trainer1pass",
+         "role": "Trainer",
+         "id": 279645770634159163
+      }
+   ]
+}

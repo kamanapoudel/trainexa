@@ -1,0 +1,36 @@
+{
+   "data": [
+      {
+         "name": "Linux",
+         "trainees": [
+            "trainee",
+            "trainee1",
+            "trainee2",
+            "windiws"
+         ],
+         "id": 160808501958011810
+      },
+      {
+         "name": "DevOps",
+         "trainees": [],
+         "id": 904891411645493362
+      },
+      {
+         "name": "windows",
+         "trainees": [],
+         "id": 259335852892431376
+      },
+      {
+         "name": "C",
+         "trainees": [
+            "trainee1"
+         ],
+         "id": 141622970686099555
+      },
+      {
+         "name": "trainee1",
+         "trainees": [],
+         "id": 236023585929227132
+      }
+   ]
+}

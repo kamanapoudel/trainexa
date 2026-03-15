@@ -1,0 +1,28 @@
+{
+   "data": [
+      {
+         "course": "Linux",
+         "question": "How to find files older than 30 days",
+         "expected_output": "find / -mtime +30",
+         "id": 303565770222782475
+      },
+      {
+         "course": "Linux",
+         "question": "How to find files older than 15 days from log path and delete it",
+         "expected_output": "find / -mtime +15 -exec rm {} \\;",
+         "id": 224394229555124556
+      },
+      {
+         "course": "C",
+         "question": "What is a pointer",
+         "expected_output": "C Pointer always points to an memory address of a variable where the value is stored",
+         "id": 110235771894573647
+      },
+      {
+         "course": "windows",
+         "question": "",
+         "expected_output": "",
+         "id": 259121053825793961
+      }
+   ]
+}

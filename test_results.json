@@ -1,0 +1,81 @@
+{
+   "data": [
+      {
+         "username": "trainee1",
+         "course": "Linux",
+         "question": "How to find files older than 30 days",
+         "code": "find / -mtime +30",
+         "output": "",
+         "score": 1,
+         "final_score_percent": 50,
+         "timestamp": "2025-04-13T12:27:59.973531",
+         "id": 331659732317346984
+      },
+      {
+         "username": "trainee1",
+         "course": "Linux",
+         "question": "How to find files older than 15 days from log path and delete it",
+         "code": "hi",
+         "output": "",
+         "score": 0,
+         "final_score_percent": 50,
+         "timestamp": "2025-04-13T12:27:59.978177",
+         "id": 289971550737541918
+      },
+      {
+         "username": "trainee2",
+         "course": "Linux",
+         "question": "How to find files older than 30 days",
+         "code": "find / -mtime +30",
+         "output": "",
+         "score": 1,
+         "final_score_percent": 50,
+         "timestamp": "2025-04-13T15:31:05.185524",
+         "id": 183197857601298329
+      },
+      {
+         "username": "trainee2",
+         "course": "Linux",
+         "question": "How to find files older than 15 days from log path and delete it",
+         "code": "ok",
+         "output": "",
+         "score": 0,
+         "final_score_percent": 50,
+         "timestamp": "2025-04-13T15:31:05.187136",
+         "id": 227611579507621198
+      },
+      {
+         "username": "trainee",
+         "course": "Linux",
+         "question": "How to find files older than 30 days",
+         "code": "hello",
+         "output": "",
+         "score": 0,
+         "final_score_percent": 0,
+         "timestamp": "2025-06-03T09:29:30.219930",
+         "id": 878842112761122938
+      },
+      {
+         "username": "trainee",
+         "course": "Linux",
+         "question": "How to find files older than 15 days from log path and delete it",
+         "code": "hello",
+         "output": "",
+         "score": 0,
+         "final_score_percent": 0,
+         "timestamp": "2025-06-03T09:29:30.221923",
+         "id": 111563116398908986
+      },
+      {
+         "username": "trainee1",
+         "course": "C",
+         "question": "What is a pointer",
+         "code": "C Pointer always points to an memory address of a variable where the value is stored",
+         "output": "",
+         "score": 1,
+         "final_score_percent": 100,
+         "timestamp": "2025-06-03T12:06:25.357380",
+         "id": 724199368548945496
+      }
+   ]
+}
